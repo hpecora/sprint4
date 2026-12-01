@@ -50,10 +50,6 @@ const paginas: Record<string, { titulo: string; descricao: string }> = {
     titulo: `Criar conta | ${SITE}`,
     descricao: "Fluxo demonstrativo de cadastro com validação de campos. Nenhum dado é armazenado neste projeto acadêmico.",
   },
-  "/participantes": {
-    titulo: `Participantes | ${SITE}`,
-    descricao: "Equipe que desenvolveu o Portal Auto no desafio acadêmico da FIAP em parceria com a Porto Seguro.",
-  },
 };
 
 export default function App({ Component, pageProps }: AppProps) {

@@ -139,7 +139,7 @@ export default function Revisao() {
         <nav className={styles.menu}>
           <Link href="/">Início</Link>
           <Link href="/agendamento">Agendamento</Link>
-          <Link href="/guincho">Consulta de CEP</Link>
+          <Link href="/consulta-cep">Consulta de CEP</Link>
           <Link href="/planos">Planos</Link>
           <Link href="/faqs">Dúvidas</Link>
         </nav>

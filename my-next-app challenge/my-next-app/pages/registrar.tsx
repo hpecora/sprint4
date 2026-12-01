@@ -52,7 +52,7 @@ export default function Registrar() {
         </Link>
         <nav className={styles.menu} aria-label="Navegação principal">
           <Link href="/">Início</Link>
-          <Link href="/guincho">Consulta de CEP</Link>
+          <Link href="/consulta-cep">Consulta de CEP</Link>
           <Link href="/planos">Planos</Link>
           <Link href="/faqs">Dúvidas</Link>
         </nav>

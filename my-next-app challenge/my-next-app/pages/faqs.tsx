@@ -141,7 +141,7 @@ export default function Faqs() {
         <nav className={styles.menu} aria-label="Navegação principal">
           <Link href="/">Início</Link>
           <Link href="/agendamento">Agendamento</Link>
-          <Link href="/guincho">Consulta de CEP</Link>
+          <Link href="/consulta-cep">Consulta de CEP</Link>
           <Link href="/planos">Planos</Link>
         </nav>
       </header>
@@ -322,7 +322,7 @@ export default function Faqs() {
           </div>
 
           <div className={styles.links}>
-            <Link href="/guincho">
+            <Link href="/consulta-cep">
               Consultar um CEP <FiArrowRight />
             </Link>
 

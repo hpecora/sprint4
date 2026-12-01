@@ -24,7 +24,7 @@ const servicos = [
   {
     titulo: "Consultar CEP",
     descricao: "Encontre rua, bairro, cidade e UF automaticamente.",
-    link: "/guincho",
+    link: "/consulta-cep",
     Icone: FiMapPin,
   },
   {
@@ -62,7 +62,7 @@ export default function Home() {
 
         <nav>
           <Link href="#servicos">Serviços</Link>
-          <Link href="/guincho">Consulta de CEP</Link>
+          <Link href="/consulta-cep">Consulta de CEP</Link>
           <Link href="/planos">Planos</Link>
           <Link href="/faqs">Dúvidas</Link>
         </nav>
@@ -91,7 +91,7 @@ export default function Home() {
             </p>
 
             <div className="acoes">
-              <Link href="/guincho" className="botao">
+              <Link href="/consulta-cep" className="botao">
                 Testar consulta de CEP <FiArrowUpRight />
               </Link>
 

@@ -27,7 +27,7 @@ export default function SiteFooter() {
             </p>
           </div>
 
-          <Link href="/guincho" className={styles.botao}>
+          <Link href="/consulta-cep" className={styles.botao}>
             Testar consulta de CEP
             <FiArrowUpRight />
           </Link>
@@ -59,7 +59,7 @@ export default function SiteFooter() {
             <h3>Explore</h3>
 
             <Link href="/">Página inicial</Link>
-            <Link href="/guincho">Consulta de CEP</Link>
+            <Link href="/consulta-cep">Consulta de CEP</Link>
             <Link href="/agendamento">Agendamento</Link>
             <Link href="/revisao">Revisão do veículo</Link>
             <Link href="/problema">Problemas no veículo</Link>

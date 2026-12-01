@@ -122,7 +122,7 @@ export default function Planos() {
         >
           <Link href="/">Início</Link>
           <Link href="/agendamento">Agendamento</Link>
-          <Link href="/guincho">Consulta de CEP</Link>
+          <Link href="/consulta-cep">Consulta de CEP</Link>
           <Link href="/faqs">Dúvidas</Link>
         </nav>
       </header>
@@ -303,7 +303,7 @@ export default function Planos() {
                 Conheça a experiência demonstrativa de
                 localização por CEP.
               </p>
-              <Link href="/guincho">
+              <Link href="/consulta-cep">
                 Testar CEP <FiArrowRight />
               </Link>
             </div>

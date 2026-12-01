@@ -10,7 +10,7 @@ import {
   FiAlertCircle,
   FiShield,
 } from "react-icons/fi";
-import styles from "./guincho.module.css";
+import styles from "./consulta-cep.module.css";
 
 type Endereco = {
   cep: string;

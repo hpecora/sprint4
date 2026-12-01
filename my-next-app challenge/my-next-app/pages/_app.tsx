@@ -1,9 +1,10 @@
 import type { AppProps } from "next/app";
 import Head from "next/head";
 import { useRouter } from "next/router";
-import Footer from "./footer";
+import Footer from "../components/Footer";
 
 const SITE = "Portal Auto";
+const URL_SITE = "https://portal-auto-fiap.vercel.app";
 
 /** Título e descrição de cada página (aparecem na aba do navegador, no Google e em compartilhamentos). */
 const paginas: Record<string, { titulo: string; descricao: string }> = {
@@ -67,6 +68,12 @@ export default function App({ Component, pageProps }: AppProps) {
         <meta property="og:locale" content="pt_BR" />
         <meta property="og:title" content={meta.titulo} />
         <meta property="og:description" content={meta.descricao} />
+        <meta property="og:url" content={`${URL_SITE}${pathname === "/" ? "" : pathname}`} />
+        <meta property="og:image" content={`${URL_SITE}/api/og`} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Portal Auto: seu carro em dia, sua vida em movimento" />
+        <meta name="twitter:card" content="summary_large_image" />
       </Head>
       <Component {...pageProps} />
       <Footer />

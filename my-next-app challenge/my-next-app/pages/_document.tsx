@@ -5,6 +5,8 @@ export default function Document() {
     <Html lang="pt-BR">
       <Head>
         <meta name="theme-color" content="#102f52" />
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <link rel="apple-touch-icon" href="/favicon.svg" />
       </Head>
       <body>
         <Main />
